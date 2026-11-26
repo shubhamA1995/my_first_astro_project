@@ -15,6 +15,6 @@ airflow:
     - conn_id: accuweather_api
       conn_type: http
       conn_host: https://dataservice.accuweather.com
-      conn_password: zpka_3531d405e9f944a9808e49f8bba1a3e8_caaf350d   # sent as a Bearer token
+      conn_password: add your api key  # sent as a Bearer token
   pools: []
   variables: []
